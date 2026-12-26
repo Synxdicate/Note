@@ -1,0 +1,5 @@
+# window layout: changes every time Obsidian opens
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+.DS_Store
