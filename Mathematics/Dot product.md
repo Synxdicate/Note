@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - mathematics
+---
 2024-08-01
 $$vector\cdot vector=scalar$$
 หรือผลคูณเชิงสเกลา (Scalar product) คือการคำนวณ vector สองตัว โดยให้ผลลัพธ์มาเป็นจำนวนจริง([[Scalar]]) จะได้ vector ใหม่ที่มีขนาดเปลี่ยน แต่ทิศทางเดิม

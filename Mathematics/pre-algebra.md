@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - mathematics
+---
 **identity numbers:**
 - Addition - 0
 - Multiplication - 1

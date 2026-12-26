@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - security
+---
 block cipher 128-bit
 - key support 128, 192, 256 bit
 number of internal rounds of the cipher

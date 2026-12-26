@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - mathematics
+---
 earth+measurement
 # basic
 - point - position

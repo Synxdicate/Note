@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - security
+---
 2024-10-30
 status: 
 Tags: 

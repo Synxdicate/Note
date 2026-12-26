@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - english
+---
 **plural** - สิ่งที่มากกว่าหนึ่ง 
 **pronoun** - เรียกแทน
 **superlative** - สิ่งเมื่อเทียบกับสิ่งอื่นมากกว่า 2 สิ่ง `-est`

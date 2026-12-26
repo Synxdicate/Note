@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - english
+---
 2024-07-27
 status: 
 Tags: [[English]]

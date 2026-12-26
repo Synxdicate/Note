@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - security
+---
 ความปลอดภัยขึ้นอยู่กับความยากในการแยก prime number 
 ส่วนประกอบมี 3 ส่วน
 1. Generating keys

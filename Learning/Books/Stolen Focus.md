@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - books
+---
 2024-07-01
 # Stolen Focus
 # 1.Focus Working

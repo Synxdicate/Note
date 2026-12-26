@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - security
+---
 # Quick note
 # venv
 ```

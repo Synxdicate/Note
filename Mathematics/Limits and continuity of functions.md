@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - mathematics
+---
 2024-07-09
 status: #incomplete 
 # Limits and continuity of functions

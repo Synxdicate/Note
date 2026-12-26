@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - programming
+---
 2024-07-01
 # docker
 แพลตฟอร์มที่จัดการ container เพื่อ pack application และ environment ของ application

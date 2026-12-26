@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - security
+---
 command
 `du -h <path>`
 

@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - mathematics
+---
 sum of `+`
 difference of `-`
 product of `*`

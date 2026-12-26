@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - programming
+---
 2024-10-28
 int = 4 bytes
 char = 1 byte ป.ล. ASCII

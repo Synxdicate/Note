@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - mathematics
+---
 function: 1 input จะ map กับ 1 output
 y และ f(x) ใช้เป็น function output
 $$h(x)=-2x^2+x+1$$

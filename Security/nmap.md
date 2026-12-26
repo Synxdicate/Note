@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - security
+---
 IPS complements IDS 
 dropped - ignored
 rejected - return RST flag

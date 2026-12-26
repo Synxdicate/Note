@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - programming
+---
 `read()`
 ```c
 int read(int fileDescriptor, void *buffer, size_t bytesToRead)

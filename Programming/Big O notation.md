@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - programming
+---
 2025-01-15
 status: 
 Tags: 

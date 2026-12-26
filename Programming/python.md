@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - programming
+---
 `pip install -r requs`
 short note
 with as:

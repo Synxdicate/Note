@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - mathematics
+---
 $$\gcd A, B$$
 $$B=A\cdot q+r$$
 $$A=$$

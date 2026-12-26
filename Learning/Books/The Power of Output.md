@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - books
+---
 2024-06-12
 # The Power of Output
 ## summarize

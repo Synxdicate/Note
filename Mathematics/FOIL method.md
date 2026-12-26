@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - mathematics
+---
 2024-07-18
 FOIL หรือ First-Outside-Inside-Last เป็นเทคนิคการคูณสองวงเล็บ ผมจะยกตัวอย่างซักโจทย์ละกัน อย่างเช่น $(a+b)(c+d)$ ก็จะได้ว่า
 1. **First:** พจน์หน้า1 * พจหน้า2 : $a\cdot c$

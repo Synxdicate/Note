@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - security
+---
 **Shellcode** is a sequence of executable instruction(s) that can
 be used to exploit vulnerable processes by injecting it into
 a processes address space

@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - books
+---
 2024-10-15
 # Deep work
 การทำงานมีสองแบบ

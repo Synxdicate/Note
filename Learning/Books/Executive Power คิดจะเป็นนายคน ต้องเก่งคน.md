@@ -1,3 +1,9 @@
+---
+publish: true
+permalink: executive-power
+tags:
+  - books
+---
 2024-06-17
 # Executive Power คิดจะเป็นนายคน ต้องเก่งคน
 # กลวิธีให้ได้มาซึ่งความภักดี

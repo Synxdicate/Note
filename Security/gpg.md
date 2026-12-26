@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - security
+---
 gen key-pair
 `gpg --full-generate-key`
 list keys

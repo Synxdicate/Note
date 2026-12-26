@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - programming
+---
 # data type
 - Bit.
 - Bit field - A group of at most 32 bits i.e., 4 bytes.

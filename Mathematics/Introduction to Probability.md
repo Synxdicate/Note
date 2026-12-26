@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - mathematics
+---
 1. simulation - prove the concept of probability method
 2. biohazard - error of method
 3. sanity check - a way to validate prove concept

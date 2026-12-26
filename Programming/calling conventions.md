@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - programming
+---
 กฎที่กำหนดการ call function วิธีที่ function จะรับ parameter จาก caller มายังไง ละก็วิธีการ return value จะทำด้วยวิธีไหน
 1. argument passing
 2. return value

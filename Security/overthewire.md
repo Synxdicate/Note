@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - security
+---
 `du` file size
 # du
 `-b 1033 -a` find 1033 bytes file all file all dir

@@ -40,7 +40,7 @@
 
 ### Books
 - [[Building a Second Brain]]
-- [[Can_t hurt me]]
+- [[Can't hurt me]]
 - [[Deep work]]
 - [[Executive Power คิดจะเป็นนายคน ต้องเก่งคน]]
 - [[Hidden Potential]]

@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - mathematics
+---
 2024-08-07
 status: 
 Tags: [[Probability and Statistics]]

@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - books
+---
 2024-10-17
 # Can't hurt me
 **the 40% rule**

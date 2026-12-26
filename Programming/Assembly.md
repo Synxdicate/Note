@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - programming
+---
 2024-07-01
 status: 
 Tags: [[Computer Architecture]]

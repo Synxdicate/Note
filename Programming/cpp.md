@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - programming
+---
 tuple - grouping diff type
 ```cpp
 std::tuple<type1, type2> tuple = std::make_tuple(value1, value2);

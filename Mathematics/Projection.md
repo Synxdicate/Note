@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - mathematics
+---
 2024-07-27
 เป็นกระบวนการที่ใช้ในการฉาย [[Vector]] หนึ่งลงบน vector หนึ่ง 
 

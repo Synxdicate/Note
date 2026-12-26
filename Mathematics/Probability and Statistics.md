@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - mathematics
+---
 2024-07-11
 status: #incomplete 
 Tags: [[Home#Mathematics|Mathematics]]

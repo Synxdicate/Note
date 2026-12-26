@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - books
+---
 2024-06-12
 # Building a Second Brain
 ในการสร้าง Second Brain เราจะใช้เทคนิค CODE

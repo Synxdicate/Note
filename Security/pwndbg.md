@@ -1,3 +1,8 @@
+---
+publish: true
+tags:
+  - security
+---
 examine: รูปแบบ x/`Count` `Format` `Size`
 	Format:
 	`x` hex
