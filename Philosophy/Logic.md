@@ -1,5 +1,6 @@
 ---
 publish: true
+updated: 2026-12-22
 tags:
   - philosophy
   - logic

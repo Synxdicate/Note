@@ -1,5 +1,7 @@
 ---
 
+publish: true
+title: CubeSat
 excalidraw-plugin: parsed
 tags: [excalidraw]
 

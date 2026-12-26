@@ -1,5 +1,6 @@
 ---
 publish: true
+updated: 2025-06-02
 tags:
   - programming
 ---
@@ -7,7 +8,7 @@ tags:
 ```c
 int read(int fileDescriptor, void *buffer, size_t bytesToRead)
 ```
-**`buffer`****: pointer points to a buffer where data that is read will be stored
+**`buffer`**: pointer points to a buffer where data that is read will be stored
 
 `memcpy()` copy memory block to memory copy 
 ```c

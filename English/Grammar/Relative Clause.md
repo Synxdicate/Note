@@ -16,10 +16,10 @@ where, at, in, on which ใช้กับสถานที่
 
 ## Defining
 ไม่มี comma
-ไม่ใช้ that
+ใช้ that ได้
 ## Non-Defining
 มี comma
-ใช้ that
+ไม่ใช้ that
 
 ---
 **Reference**

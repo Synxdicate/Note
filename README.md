@@ -7,8 +7,9 @@ Start at [Home.md](Home.md).
 | --- | --- |
 | `Networking/` | CCNA, CCNP, wireless |
 | `Security/` | Cryptography, binary exploitation, web and network testing, CTF |
+| `IT Risk/` | Risk management, Thai cyber and data laws, backup |
 | `Programming/` | C, C++, assembly, Python, Docker, Git |
-| `Mathematics/`, `Science/` | Algebra to calculus, probability, proofs, maths for CS, electronics, quantum |
+| `Mathematics/`, `Science/` | Algebra to calculus, probability, proofs, maths for CS, electronics, quantum, chemistry |
 | `Philosophy/` | Philosophy and logic |
 | `Learning/` | How to study, and notes on books in `Learning/Books/` |
 | `English/` | Grammar, vocabulary, TOEIC, the 1-120 day plan |

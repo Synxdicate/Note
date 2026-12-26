@@ -1,5 +1,6 @@
 ---
 
+publish: true
 excalidraw-plugin: parsed
 tags: [excalidraw]
 
