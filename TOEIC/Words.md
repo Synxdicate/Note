@@ -1,0 +1,37 @@
+- beneath
+- towards
+- incentive
+- prestigious
+- unveiled
+- capitalize
+- accidentally
+- specifically
+- randomly
+- thoroughly
+- regularly
+- mandatory
+- reprimanded
+- deliberately
+- hinges
+- i'm expecting a call = กำลังรอสาย
+- intensely
+- ultimately
+- concisely
+- sizable
+- cuisine = อาหารประจำถิ่น
+- provide = ฝาก จัดเตรียม
+- encourages = สนับสนุน
+- stopped = หยุด ไม่ใช้กับสถานที่
+- closed = หยุด ใช้กับสถานที่
+- raised = ระดม
+- tackled = จัดการ ปัญหา
+- plan to
+- concluded = สรุปจบ
+- prevent ป้องกัน
+- affordable = ที่จ่ายไหว
+- permitted = ได้รับอนุญาต
+- quite = ค่อนข้าง / มาก
+- such = เช่นนั้น
+- attached = แนบมา
+so + adj + that
+so + adj/adv
