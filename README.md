@@ -6,10 +6,11 @@ Start at [Home.md](Home.md).
 | Folder | What goes in it |
 | --- | --- |
 | `Networking/` | CCNA, CCNP, wireless |
-| `Security/` | Cryptography and security research |
-| `Mathematics/`, `Science/` | Proofs, maths for CS, electronics, quantum |
+| `Security/` | Cryptography, binary exploitation, web and network testing, CTF |
+| `Programming/` | C, C++, assembly, Python, Docker, Git |
+| `Mathematics/`, `Science/` | Algebra to calculus, probability, proofs, maths for CS, electronics, quantum |
 | `Philosophy/` | Philosophy and logic |
-| `Learning/` | How to study |
+| `Learning/` | How to study, and notes on books in `Learning/Books/` |
 | `English/` | Grammar, vocabulary, TOEIC, the 1-120 day plan |
 | `Finance/` | Personal finance and quant |
 | `Excalidraw/` | Drawings |

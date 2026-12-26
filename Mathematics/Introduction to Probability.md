@@ -15,7 +15,6 @@ defined first place, second place, and third place winners. How many possibiliti
 are there for the first, second, and third place winners?
 
 can apply to tree diagram
-![[Pasted image 20250417215607.png]]
 1.  พจน์ไหนขึ้นก่อนท้ายสุดแล้วมีค่าเท่ากัน $A\cdot B=B\cdot A$
 
 Birthday Problem

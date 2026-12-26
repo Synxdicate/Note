@@ -10,7 +10,6 @@ improper fractions: เลขบนมากกว่าเลขล่าง
 mix number: ประกอบด้วย whole number และ fraction
 ถ้าจะทำเป็น mix number เอาส่วนหารเศษแล้วเอา remainder เป็น fraction ex. $\frac{19}{9}=2 \frac{1}{9}$ ตัวส่วนยังเหมือนเดิม
 ex. $4\frac{1}{2}=\frac{9}{2}$ ให้คิดว่าเติมครึ่งแก้ว 9 ใบ หรือ เติมเต็มแก้ว 4 ใบ + ครึ่งแก้ว 1 ใบ
-![[Pasted image 20250525142847.png]]
 # Distributing first
 $c(ab)=ca+cb$
 $-(a+b)=-1(a+b)=-1(a)-1(b)$
@@ -30,7 +29,6 @@ palindromes = return back again
 **term** = กลุ่มของตัวเลข 
 # factor
 ex. $25x^2+50b-75x^3=x^2+2b-3x^3$ factoring by $25$
-![[Pasted image 20250526025052.png]]
 ถ้าไม่ใช้เทคนิค FOIL ก็ใช้ Distributive properties ได้ 
 > จริงๆมันก็คือ FOIL นั่นแหละ แต่อยากแอ็คเฉยๆ
 $$(a+b)(c+d)=a(c+d)+b(c+d)=ac+ad+bc+bd$$
@@ -52,7 +50,6 @@ $3x-4y=-13$
 3. Graphing Method พลอตกราฟ
 # inequality
 ถ้าคูณ/หาร ด้วยค่าที่เป็น negative ต้องกลับด้านลูกศร
-![[Pasted image 20250527133813.png]]
 # Quadratic
 $$ax^2+bx+c$$
 the quadratic formula:$$x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}$$

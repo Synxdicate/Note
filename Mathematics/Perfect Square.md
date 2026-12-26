@@ -1,6 +1,6 @@
 2024-07-22
 status: 
-Tags: [[Mathematic]]
+Tags: [[Home#Mathematics|Mathematics]]
 
 # Perfect Square
 จำนวนเต็มที่สามารถเขียนอยู่ในรูปกำลังสองของจำนวนเต็ม

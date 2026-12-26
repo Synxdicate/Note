@@ -1,6 +1,6 @@
 2024-07-26
 status: 
-Tags: [[Mathematic]] [[cartesian coordinate system]]
+Tags: [[Home#Mathematics|Mathematics]] [[cartesian coordinate system]]
 
 # Vector
 จะมีขนาด(magnitude) และทิศทาง(Direction)

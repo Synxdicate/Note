@@ -4,7 +4,6 @@ Tags: [[English]]
 
 # Tenses
 
-![[Pasted image 20240703025559.png]]
 present, past, future บอกถึงช่วงเวลา ในส่วน simple continuous perfect perfect con บอกวิธีการใช้ วิธีการเกิดของเหตุการณ์
 
 # Present

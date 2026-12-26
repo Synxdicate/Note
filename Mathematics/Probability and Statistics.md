@@ -1,6 +1,6 @@
 2024-07-11
 status: #incomplete 
-Tags: [[Mathematic]]
+Tags: [[Home#Mathematics|Mathematics]]
 
 # Probability and Statistics
 # Statistics
@@ -103,7 +103,6 @@ Ex.
 10. ควอไทล์ (Quartile)
 
 
-![[0_wHMvuwRa_YF9SFwY.webp]]
 
 #### mean
 $$\mu=\frac{\sum\limits^N_{i=1}x_i}{N}$$
@@ -190,7 +189,6 @@ $$S=\sqrt\frac{\sum\limits(x_i-\bar{x})^2}{n-1}$$
 $$\sigma^2=\frac{\sum\limits(x_i-\mu)^2}{N}$$
 $$S^2=\frac{\sum\limits(x_i-\bar{x})^2}{n-1}$$
 > สูตรเพิ่มเติม
-![[Pasted image 20240716014134.png]]
 
 #### Relative variation
 การกระจายสัมพัทธ์ เป็นการวัดการกระจายของข้อมูลในรูปแบบที่เป็นสัดส่วน โดยเอา standard deviation/mean
@@ -220,7 +218,6 @@ $$Kurtosis=\frac{n(n+1)\sum\limits^n_{i=1}(X_i-\bar{x})^4}{(n-1)(n-2)(n-3)S^4}-\
 เรียงจากน้อย -> มาก
 - **คลอไทล์ (Quartile)** แบ่งข้อมูลออกเป็น 4 ส่วนเท่า ๆ กัน สึ่งข้อมูลทั้งหมดเป็น 100% แต่ละส่วนแบ่งเป็น 25% ของข้อมูลทั้งหมด
 $$Q_i=\frac{i(n+1_)}{4}$$
-![[Quartile-V2-72cf41f265dd40b3a0f043e32b4c611c.jpg]]
 
 - **เปอร์เซ็นไทล์ (Percentile)**
 $$P_i=\frac{i(n+1)}{100}$$

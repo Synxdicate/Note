@@ -52,7 +52,6 @@ Last-In-First-Out
 Conceptual of RAM which is designed by OS when a program is start
 stack จะขยายจาก high address -> low address
 - RSP point ไปที่ top stack ปัจจุบัน
-![[Pasted image 20250210183644.png]]
 
 `push` - decrement RSP
 `pop` - increment RSP
@@ -133,9 +132,6 @@ ebp -> bottom stack
 | --------------- | ----------------- |
 | IMUL r32, r/m32 | r32 = r32 * r/m32 |
 | IMUL r64, r/m64 | r64 = r64 * r/m64 |
-![[Pasted image 20250329150049.png]]
-![[Pasted image 20250329150223.png]]
-![[Pasted image 20250329150303.png]]
 signed bit:
 	`1` -> negative
 	`0` -> positive

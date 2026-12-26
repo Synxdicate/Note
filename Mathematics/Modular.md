@@ -1,6 +1,6 @@
 2025-02-06
 status: 
-Tags: [[Mathematic]]
+Tags: [[Home#Mathematics|Mathematics]]
 
 # Modular
 จากเดิมที่เราโฟกัสกับผลหาร(Quotient)

@@ -12,4 +12,3 @@ https://www.exploit-db.com/shellcodes/47008
 3. Does not contain any NULL bytes `00`
 
 https://www.ired.team/offensive-security/code-injection-process-injection/writing-custom-shellcode-encoders-and-decoders
-![[image/image.png]]

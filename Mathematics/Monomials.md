@@ -1,6 +1,6 @@
 2024-07-12
 status: 
-Tags: [[Mathematic]] 
+Tags: [[Home#Mathematics|Mathematics]] 
 
 ## Note after read
 **เอกนาม = ตัวเลข+ตัวแปร**

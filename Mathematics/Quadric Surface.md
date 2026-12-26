@@ -1,6 +1,6 @@
 2024-07-23
 status: 
-Tags: [[Mathematic]]
+Tags: [[Home#Mathematics|Mathematics]]
 
 # Quadric Surface
 นิยาม: พื้นผิวกำลังสองเป็นพื้นผิวในปริภูมิ 3 มิติ อยู่ใน term ของ $x, y, z$ ในรูปทั่วไปเป็น
